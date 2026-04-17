@@ -1,0 +1,14 @@
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\bin\Debug\net10.0\AnimalInheritance.exe
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\bin\Debug\net10.0\AnimalInheritance.deps.json
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\bin\Debug\net10.0\AnimalInheritance.runtimeconfig.json
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\bin\Debug\net10.0\AnimalInheritance.dll
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\bin\Debug\net10.0\AnimalInheritance.pdb
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.AssemblyInfoInputs.cache
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.AssemblyInfo.cs
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.csproj.CoreCompileInputs.cache
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.dll
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\refint\AnimalInheritance.dll
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.pdb
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\AnimalInheritance.genruntimeconfig.cache
+C:\Users\adsvi\Downloads\PCC\AnimalInheritance\obj\Debug\net10.0\ref\AnimalInheritance.dll

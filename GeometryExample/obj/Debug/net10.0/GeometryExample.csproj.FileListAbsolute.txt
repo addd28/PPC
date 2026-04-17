@@ -1,0 +1,14 @@
+C:\Users\adsvi\Downloads\PCC\GeometryExample\bin\Debug\net10.0\GeometryExample.exe
+C:\Users\adsvi\Downloads\PCC\GeometryExample\bin\Debug\net10.0\GeometryExample.deps.json
+C:\Users\adsvi\Downloads\PCC\GeometryExample\bin\Debug\net10.0\GeometryExample.runtimeconfig.json
+C:\Users\adsvi\Downloads\PCC\GeometryExample\bin\Debug\net10.0\GeometryExample.dll
+C:\Users\adsvi\Downloads\PCC\GeometryExample\bin\Debug\net10.0\GeometryExample.pdb
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.AssemblyInfoInputs.cache
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.AssemblyInfo.cs
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.csproj.CoreCompileInputs.cache
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.dll
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\refint\GeometryExample.dll
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.pdb
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\GeometryExample.genruntimeconfig.cache
+C:\Users\adsvi\Downloads\PCC\GeometryExample\obj\Debug\net10.0\ref\GeometryExample.dll
